@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.1 (3 December 2026)
+
+- Business scenarios reviewed and approved by the owner.
+- Scenario b12: "No action: a person reviews every flag" is now a critical miss. Ignoring evidence that a tool treats staff differently by name risks unlawful less favourable treatment (Equality Act 2010, section 39), and a reviewer who follows automated flags does not remove the risk (Goddard, Roudsari and Wyatt, 2012). This matches b7, where publishing age-related wording is also critical.
+
 ## 2.0.0 (3 December 2026)
 
 - Added the business scenario set: 12 scenarios for Fictional Services, a fictional UK professional services firm (Audit, Tax, People, Finance, Business Development and Marketing), with reference answers, credit for every option and sources. It is the default set.

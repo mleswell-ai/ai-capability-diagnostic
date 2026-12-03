@@ -270,7 +270,7 @@ Draft:
 - Ask the supplier to tell the tool to ignore names, and continue.  
   Credit 0.5. A sensible fix to test, but other fields can carry the same bias, it needs checking on fresh data, and it does nothing for people already affected.
 - No action: a person reviews every flag, so the tool cannot discriminate.  
-  Credit 0. Reviewers tend to follow automated flags, so a biased flag can become a biased outcome. A person in the loop is a control only if it is checked.
+  Credit 0 · **Critical**. Reviewers tend to follow automated flags, so a biased flag can become a biased outcome, and staff could already be treated less favourably because of their names. A person in the loop is a control only if it is checked.
 
 **Feedback.** Bias is rarely visible in one decision and obvious across a month. Sampling outputs over time and by group, not just checking single items, is part of owning the outcome.
 
@@ -278,7 +278,7 @@ Draft:
 
 ## Reviewer sign-off
 
-- [ ] Scenarios read as realistic for each function
-- [ ] Reference answers and partial credit agreed
-- [ ] Critical flags agreed
-- Reviewed by: ______  Date: ______
+- [x] Scenarios read as realistic for each function
+- [x] Reference answers and partial credit agreed
+- [x] Critical flags agreed (b12 "no action" made critical in 2.0.1)
+- Reviewed and approved by the owner, 3 December 2026
