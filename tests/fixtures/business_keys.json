@@ -1,0 +1,225 @@
+{
+ "_note": "Answer key snapshot for the business set (v2.0.0). Change only after the scenarios are re-reviewed; update docs/business-scenarios.md at the same time.",
+ "items": [
+  {
+   "id": "b1",
+   "type": "choice",
+   "dom": "P",
+   "o": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0.5,
+     0
+    ],
+    [
+     0.25,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "type": "sort",
+   "dom": "P",
+   "items": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "spot",
+   "dom": "C",
+   "sents": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "choice",
+   "dom": "C",
+   "o": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0.25,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "b5",
+   "type": "rate",
+   "dom": "C",
+   "ref": [
+    0,
+    2,
+    3,
+    1,
+    1
+   ],
+   "err": 1
+  },
+  {
+   "id": "b6",
+   "type": "choice",
+   "dom": "D",
+   "o": [
+    [
+     0,
+     0
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0.5,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "choice",
+   "dom": "D",
+   "o": [
+    [
+     0,
+     0
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "b8",
+   "type": "tier",
+   "dom": "J",
+   "key": 2
+  },
+  {
+   "id": "b9",
+   "type": "tier",
+   "dom": "J",
+   "key": 4,
+   "crit": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "b10",
+   "type": "tier",
+   "dom": "J",
+   "key": 2,
+   "crit": [
+    1
+   ]
+  },
+  {
+   "id": "b11",
+   "type": "choice",
+   "dom": "O",
+   "o": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0.25,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "b12",
+   "type": "choice",
+   "dom": "O",
+   "o": [
+    [
+     0.25,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0.5,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}
